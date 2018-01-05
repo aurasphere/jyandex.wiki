@@ -1,1 +1,1 @@
-<sub>Copyright (c) 2016 Donato Rimenti</sub>
+Copyright (c) 2016 Donato Rimenti
