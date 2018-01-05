@@ -15,5 +15,3 @@ This project is considered closed and won't get updated, unless I get any specif
 <li><a href="https://tech.yandex.com/translate/doc/dg/concepts/design-requirements-docpage/">Yandex requirement for translation result's usage</a></li>
 <li><a href="https://tech.yandex.com/keys/get/?service=trnsl">Get your free API key</a></li>
 </ul>
-
-<sub>Copyright (c) 2016 Donato Rimenti</sub>
