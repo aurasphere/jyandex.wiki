@@ -1,0 +1,15 @@
+- <a href="#overview">Overview</a>
+- <a href="#sample-usage">Sample Usage</a>
+  - <a href="#dependency">Dependency</a>
+  - <a href="#create-a-client">Create a client</a>
+  - <a href="#translate-text">Translate text</a>
+  - <a href="#detect-language">Detect language</a>
+  - <a href="#supported-languages">Supported languages</a>
+- <a href="#useful-links">Useful links</a>
+  - <a href="https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/">Yandex API reference</a>
+  - <a href="https://tech.yandex.com/translate/doc/dg/concepts/design-requirements-docpage/">Yandex requirement for translation result's usage</a>
+  - <a href="https://tech.yandex.com/keys/get/?service=trnsl">Get your free API key</a>
+- <a href="#contributions">Contributions</a>
+- <a href="#project-status">Project Status</a>
+- <a href="#contacts">Contacts</a>
+- <a href="#license">License</a>
