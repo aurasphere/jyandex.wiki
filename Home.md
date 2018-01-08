@@ -1,4 +1,5 @@
-# Jyandex
+## Overview
+
 A Java library client for Yandex Translate service.
 
 This library offers three services: text translation, text language detection and available languages for translation.
